@@ -3,6 +3,7 @@
 This project demonstrates deploying a Mario game on a fully provisioned Kubernetes cluster hosted on AWS EKS, using Infrastructure as Code (IaC) and cloud-native tools.
 ## 🌐 Live Demo
 [Click here to open the app](http://afbdb108a67f045f4b74accdabeaed65-1352111589.ap-south-1.elb.amazonaws.com)
+
 Table of Contents
 
 Prerequisites
